@@ -2,8 +2,8 @@
 
 * RUBRIK, Rubrik
 * VARUNR, Varunr
-* PRODUKTNAMN, Produktnamn,Namn
-* ÅRGÅNG, Årgång"),
+* PRODUKTNAMN, Produktnamn, Namn
+* ÅRGÅNG, Årgång
 * SORTIMENT, Sortiment
 * VOLYM, Volym
 * PRIS, Pris
@@ -22,6 +22,6 @@
 * SÄSONG, Säsong
 * DEPÅ, Depå, TSLS: Depå
 * ANTAL, Antal
-* ORDNR, Order nr, Ord nr
+* ORDERNR, Order nr, Ord nr
 * FÖRPACKNING, Förpackning
 
