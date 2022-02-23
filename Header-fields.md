@@ -1,7 +1,7 @@
 ## Known headers (format: internal name, name in excel, variants allowed in excel)
 
 * RUBRIK, Rubrik
-* VARUNR, Varunr
+* VARUNR, Varunr, Vnr
 * PRODUKTNAMN, Produktnamn, Namn
 * ÅRGÅNG, Årgång
 * SORTIMENT, Sortiment
